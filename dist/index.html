@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ward.ps | League of Legends Vision</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css">
+<script defer src="home.js"></script>
+<link rel="stylesheet" href="product.css"></head>
+<body class="landing">
+<header class="masthead"><div class="topline">
+<a href="index.html" class="wordmark" aria-label="Ward.ps"><span class="ward-mark"><img src="assets/mark-day.svg" alt="Ward.ps"><img src="assets/mark-night.svg" alt="Ward.ps"></span></a>
+<nav aria-label="Ward.ps"><a href="index.html" aria-current="page" data-t="home">홈</a><a href="report.html" data-t="reports">시야 리포트</a><a href="map.html" data-t="map">전술 맵</a><a href="#highlights" data-t="clips">하이라이트</a></nav>
+<div class="tools">
+<div class="preference"><button id="theme" class="pref-trigger" type="button" aria-label="테마" aria-expanded="false" aria-controls="theme-options">☾</button>
+<div class="pref-popover" id="theme-options" hidden><button type="button" data-theme-option="system"><span aria-hidden="true">▣</span><span></span></button><button type="button" data-theme-option="light"><span aria-hidden="true">☀</span><span></span></button><button type="button" data-theme-option="dark"><span aria-hidden="true">☾</span><span></span></button></div></div>
+<div class="preference"><button id="language" class="pref-trigger" type="button" aria-label="언어" aria-expanded="false" aria-controls="language-options"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg><sup id="locale-code">KO</sup></button>
+<div class="pref-popover language-options" id="language-options" hidden><button type="button" data-locale="ko" lang="ko">한국어</button><button type="button" data-locale="en" lang="en">English</button><button type="button" data-locale="ja" lang="ja">日本語</button><button type="button" data-locale="es" lang="es">Español</button><button type="button" data-locale="pt" lang="pt">Português</button><button type="button" data-locale="zh-TW" lang="zh-TW">繁體中文</button></div></div>
+<button class="account" id="login" data-t="login">로그인</button>
+<span id="signed-in" hidden></span><button class="account" id="logout" data-t="logout" hidden>로그아웃</button></div>
+</div></header>
+<main class="home-main">
+<section class="lookup" aria-label="Riot ID">
+<h1 class="hero-logo" aria-label="Ward.ps"><span class="ward-mark"><img src="assets/mark-day.svg" alt="Ward.ps"><img src="assets/mark-night.svg" alt="Ward.ps"></span></h1>
+<form id="lookup-form" class="lookup-form">
+<label class="region"><span data-t="region">서버</span><select id="region" name="region"></select></label>
+<label class="riot-id"><span data-t="riotId">Riot ID</span><input name="riotId" type="search" placeholder="Hide on bush #KR1" autocomplete="off" required maxlength="80"></label>
+<button class="find" data-t="search">검색</button>
+</form>
+<div class="lookup-footer"><button type="button" id="example" data-t="example">샘플 전적 보기</button><p id="search-status" role="status"></p></div>
+</section>
+<section id="highlights" class="highlights">
+<div class="section-heading"><div><h2 data-t="clips">와드 하이라이트</h2></div></div>
+<div class="clips">
+<button class="clip" data-clip="baron"><span class="thumb" style="--poster:url(assets/cover-baron.svg)"><span class="play" aria-hidden="true">▶</span><span class="runtime">0:08</span></span><strong data-t="baron">바론 뒤 와드가 포착한 진입</strong><small data-t="control">제어 와드 · 재현 영상</small></button>
+<button class="clip" data-clip="dragon"><span class="thumb" style="--poster:url(assets/cover-dragon.svg)"><span class="play" aria-hidden="true">▶</span><span class="runtime">0:08</span></span><strong data-t="dragon">드래곤 앞, 먼저 확보한 강가 시야</strong><small data-t="stealth">투명 와드 · 재현 영상</small></button>
+<button class="clip" data-clip="sweep"><span class="thumb" style="--poster:url(assets/cover-sweep.svg)"><span class="play" aria-hidden="true">▶</span><span class="runtime">0:08</span></span><strong data-t="sweep">시야를 지우고 만든 매복</strong><small data-t="lens">예언자의 렌즈 · 재현 영상</small></button>
+</div></section>
+</main>
+<footer class="home-footer"><a href="index.html">Ward.ps</a><span data-t="foot">리그 오브 레전드 시야 분석</span></footer>
+<dialog id="auth-dialog" aria-labelledby="auth-title"><div class="dialog-top"><h2 id="auth-title"></h2><button type="button" class="close" data-close aria-label="닫기">×</button></div>
+<p class="source" id="demo-note">데모 계정 화면입니다. 예시 정보를 입력해 주세요.</p><form id="auth-form" class="auth-form"><label id="name-field"><span data-t="name">닉네임</span><input name="displayName" autocomplete="nickname" maxlength="30"></label>
+<label><span data-t="email">이메일</span><input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+<label><span data-t="password">비밀번호</span><input type="password" name="password" minlength="8" maxlength="128" required></label>
+<p id="auth-status" role="status"></p><button class="find" id="auth-submit"></button>
+<button type="button" class="swap" id="auth-switch"></button></form></dialog>
+<dialog id="video-dialog" aria-labelledby="video-title"><div class="dialog-top"><h2 id="video-title"></h2><button type="button" class="close" data-close aria-label="닫기">×</button></div><video controls playsinline></video></dialog>
+</body></html>

@@ -125,3 +125,14 @@ python3 -m unittest discover -s tests -v
 ```
 
 이 프로젝트는 Riot Games가 보증하거나 후원하지 않습니다. League of Legends와 관련 자산의 권리는 Riot Games에 있습니다.
+
+## Ward.ps 프런트엔드
+
+`dist/`에서 정적 프런트엔드를 실행합니다.
+
+```bash
+python -m http.server 8000 --bind 127.0.0.1 --directory dist
+```
+
+브라우저에서 http://127.0.0.1:8000 을 열고 '샘플 전적 보기'로 시작합니다.
+시야 리포트와 전술 맵의 챔피언 위치 및 와드 이벤트는 샘플 데이터이며, 아이콘은 `dist/assets/minimap/`에 포함되어 있습니다.

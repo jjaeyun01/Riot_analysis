@@ -1,0 +1,25 @@
+/* The complete wordmark scales as one drawing. No browser text metrics are involved. */
+.ward-mark,.ward-mark img{display:block;width:100%;height:auto}
+.ward-mark img:last-child,[data-theme=dark] .ward-mark img:first-child{display:none}
+[data-theme=dark] .ward-mark img:last-child{display:block}
+.brand,.wordmark{width:94px;flex:0 0 94px;line-height:0}
+.lookup .hero-logo{width:clamp(216px,30vw,342px);margin:0 auto 27px;line-height:0}
+:root{--bg:#f5f6f2;--surface:#fff;--sub:#eff2ec;--line:#d7dfd7;--ink:#17271e;--muted:#516158;--accent:#306342;--soft:#e4eee2}
+:root[data-theme=dark]{--bg:#101714;--surface:#17201b;--sub:#202c24;--line:#344039;--ink:#edf1e9;--muted:#a9b8ad;--accent:#b3d49a;--soft:#2d4031}
+body{font-size:16px;background:var(--bg);letter-spacing:-.012em}body::before,.landing::before{display:none}
+.landing{background:var(--bg);color:var(--ink);--landing-panel:var(--surface);--landing-line:var(--line);--landing-text:var(--ink);--landing-muted:var(--muted);--landing-accent:var(--accent)}
+header,.masthead{background:var(--surface);border-color:var(--line)}
+.header,.topline,main,footer,.home-main,.home-footer{width:min(1120px,calc(100% - 48px))}
+.header,.topline{min-height:66px;gap:32px}
+.nav a,.topline nav a{font-size:14px}.home-main{padding:0 0 44px}
+.lookup{position:relative;isolation:isolate;padding:clamp(45px,6vw,76px) 12px 32px}
+.lookup::before{content:"";position:absolute;z-index:-1;inset:0 calc((100vw - 100%)/-2);background:var(--art) center 46%/cover;opacity:.14;mask-image:linear-gradient(#000 58%,transparent 100%);pointer-events:none}
+body{overflow-x:clip}.lookup-form{border-radius:7px;background:var(--surface);border-color:var(--line);max-width:660px;box-shadow:0 3px 9px #05160b0a;padding:6px}
+.lookup-form label span{font-size:12px}.lookup-form .find{padding-inline:24px;border-radius:4px}.lookup-footer{margin-top:9px}.lookup-footer button{font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.section-heading{padding:20px 0 16px;border-top:2px solid var(--ink)}.section-heading h2{font-size:23px}
+.clips{grid-template-columns:1.4fr 1fr 1fr;gap:22px}.clip{display:flex;flex-direction:column;align-items:stretch;border:0;border-radius:0;background:none;padding:0;color:var(--ink)}.clip strong,.clip small{padding:0}.clip strong{margin:12px 0 2px;font-size:17px;letter-spacing:-.03em}.clip small{font-size:13px}.thumb{aspect-ratio:auto;height:clamp(130px,16vw,214px);border-radius:4px;overflow:hidden}.clip:hover strong{text-decoration:underline;text-underline-offset:4px}.runtime{font:12px/1.6 ui-monospace,monospace}.play{border-radius:50%;padding:0;width:29px;height:29px;display:grid;place-items:center;background:#12251de6;border:1px solid #adbca777}
+.page-title,.profile.panel{padding:22px 0 24px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none}.page-title h1,.profile h1{font-size:clamp(30px,4vw,44px);letter-spacing:-.055em}.panel{border-radius:5px}.pad{padding:21px}.panel-head h2,h2{font-size:18px}.grid,.stack{gap:18px}.panel-head{padding-bottom:11px;border-bottom:1px solid var(--line)}.row{padding:10px 0}.tabs button{font-size:14px}.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--surface)}.map{border-radius:3px}.match{display:grid;grid-template-columns:.7fr 1fr 1fr 1fr;gap:10px;padding:17px 0;font-variant-numeric:tabular-nums}.profile-grid{align-items:start}.stats{padding-top:6px}.metric{font-weight:650;font-size:30px}
+@media(max-width:850px){.header,.topline{gap:8px 20px}.header,.topline,main,footer,.home-main,.home-footer{width:calc(100% - 32px)}.lookup{padding-top:45px}.clips{gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.brand,.wordmark{width:78px;flex-basis:78px}.clips{display:flex;flex-direction:column;gap:0}.clip{display:grid;grid-template-columns:112px 1fr;column-gap:13px;align-content:center;border-bottom:1px solid var(--line);padding:12px 0}.thumb{grid-row:span 2;height:73px}.clip strong{align-self:end;margin:0;font-size:15px}.clip small{align-self:start;margin-top:3px}.section-heading{padding-bottom:4px}.lookup{padding:38px 0 19px}.lookup-form .find{padding-inline:12px}.match{grid-template-columns:.7fr 1fr 1fr;font-size:14px}.match> :last-child{grid-column:2/-1}.pad{padding:15px}}
+
+canvas.map{background:#080b09 url('assets/summoners-rift-16.23.1.png') center / 100% 100% no-repeat}
